@@ -1,0 +1,300 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b10;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Header */
+
+.main-container {
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.top-bar {
+    text-align: center;
+    padding: 15px;
+}
+
+.top-bar h2 {
+    letter-spacing: 5px;
+    font-size: 20px;
+}
+
+.top-bar h2 span {
+    color: cyan;
+}
+
+.top-bar p {
+    color: #888;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Album */
+
+/* .album-container {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+    padding: 10px;
+}
+
+#album {
+    margin: auto;
+} */
+
+.album-container {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    overflow: visible;
+}
+
+#album {
+    margin: 0 auto;
+}
+
+.page {
+    background: #f5f0e8;
+    color: #171717;
+    overflow: hidden;
+}
+
+.page-content {
+    width: 100%;
+    height: 100%;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.page-content img {
+    width: 100%;
+    height: 72%;
+    object-fit: cover;
+}
+
+.page-content h3 {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.page-content p {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Cover */
+
+.cover {
+    background: #101b25;
+    color: white;
+}
+
+.cover-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.cover-content span {
+    color: cyan;
+    letter-spacing: 4px;
+    font-size: 10px;
+}
+
+.cover-content h1 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.cover-content p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+/* Controls */
+
+.controls {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+}
+
+.controls button {
+    background: transparent;
+    border: 1px solid cyan;
+    color: cyan;
+    padding: 9px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#page-number {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Rotate screen */
+
+.rotate-screen {
+    display: none;
+}
+
+/* Mobile portrait */
+
+@media screen and (max-width: 767px)
+and (orientation: portrait) {
+
+    .main-container {
+        display: none;
+    }
+
+    .rotate-screen {
+        position: fixed;
+        inset: 0;
+        background: #080b10;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 30px;
+        z-index: 9999;
+    }
+
+    .rotate-icon {
+        font-size: 60px;
+        margin-bottom: 20px;
+        animation: rotatePhone 2s infinite ease-in-out;
+    }
+
+    .rotate-screen h2 {
+        color: cyan;
+        margin-bottom: 10px;
+    }
+
+    .rotate-screen p {
+        color: #888;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
+
+@keyframes rotatePhone {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(90deg);
+    }
+}
+
+
+.main-container {
+    width: 100%;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.top-bar {
+    flex-shrink: 0;
+}
+
+.album-container {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: visible;
+}
+
+.controls {
+    position: relative;
+    z-index: 100;
+
+    flex-shrink: 0;
+    width: 100%;
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    background: #080b10;
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+.main-container {
+    width: 100%;
+    height: 100dvh;
+
+    display: grid;
+    grid-template-rows: 55px minmax(0, 1fr);
+
+    overflow: hidden;
+}
+
+.album-container {
+    grid-row: 2;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+}
